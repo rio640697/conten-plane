@@ -63,6 +63,51 @@ input,select,textarea{font-size:16px;min-height:42px}.btn{min-height:42px}
 .hd h1{margin:0;font-size:clamp(1.25rem,4.5vw,1.9rem);line-height:1.15;letter-spacing:-.01em}
 .hd h1 span{display:block;font-size:.62em;letter-spacing:.14em;text-transform:uppercase;background:linear-gradient(90deg,var(--ac),#c9a400);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800;margin-top:3px}
 .hd .sp{flex:1;min-width:0}
+
+.tt{--pc:#f4d90f}.tg{--pc:#5b83e6}.ig{--pc:#6cc0f7}
+.kpis{grid-template-columns:repeat(2,1fr)}
+@media(min-width:900px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.kpi.tt .bar i,.kpi.ig .bar i{background:var(--pc)}
+.leg{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:.85rem;color:var(--mu);margin:2px 0 12px}.leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--pc)}
+.seg{display:flex;gap:6px}.seg .btn{padding:6px 12px;min-height:36px;font-size:.85rem}
+.cht{display:grid;grid-template-columns:repeat(12,1fr)}
+.bars{height:240px;display:flex;align-items:flex-end;gap:2px;padding:0 4px;border-bottom:2px solid var(--tx);background:repeating-linear-gradient(to top,transparent 0 59px,rgba(80,90,170,.2) 59px 60px)}
+.b{flex:1;height:var(--p);min-height:2px;background:var(--c);border-radius:4px 4px 0 0;position:relative}.b em{display:none}
+.ml{display:block;text-align:center;font-size:.8rem;color:var(--mu);padding-top:6px}
+.blk{border:1px solid var(--gb);border-radius:14px;padding:2px 12px 12px;margin-top:10px;background:var(--in)}
+.blk h3{display:flex;align-items:center;gap:8px;margin-top:10px}.blk h3:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--pc)}
+.pf{display:grid;grid-template-columns:1fr;gap:0 12px}
+@media(min-width:768px){.pf{grid-template-columns:1fr 1fr}.md:has(.pf){max-width:900px}}
+.trk .item{display:grid;grid-template-columns:62px minmax(0,1fr) 150px 150px;gap:4px 12px;align-items:center}
+.sts{display:contents}.st{font-size:.82rem;white-space:nowrap}.st:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--pc);margin-right:6px}
+
+@media(max-width:640px){
+.trk .item{grid-template-columns:auto minmax(0,1fr)}.trk .item .t{order:0;flex:none;white-space:nowrap}.sts{display:flex;gap:4px 14px;flex-wrap:wrap;grid-column:1/-1}
+.cht{grid-template-columns:1fr;gap:12px}.cm{display:grid;grid-template-columns:34px 1fr;align-items:center}.ml{order:-1;padding:0;text-align:left}
+.bars{height:auto;flex-direction:column;align-items:stretch;gap:3px;border:0;background:none;padding:0}
+.b{flex:none;height:12px;width:calc(var(--p)*.72);min-width:3px;border-radius:0 5px 5px 0}
+.b em{display:block;position:absolute;left:100%;top:50%;transform:translateY(-50%);padding-left:6px;font-style:normal;font-size:.7rem;color:var(--mu);white-space:nowrap}.b.tg em{display:none}}
+
+nav#nav{display:flex;justify-content:space-between;align-items:center;gap:2px;padding:8px;border-radius:999px;overflow:visible;flex-wrap:nowrap}
+nav .nv{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 14px;border-radius:999px;color:var(--tx);background:transparent;font-weight:700}
+nav .nv svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+nav .nv span{display:none}
+nav button.nv.on{background:linear-gradient(90deg,#10122b,#3a3f9a);color:#fff;padding:0 20px}
+nav .nv.on span{display:inline}
+@media(min-width:768px){nav#nav{display:inline-flex;gap:6px}nav .nv span{display:inline}}
+@media(max-width:640px){.logo{height:38px}.hd{gap:10px;padding:10px 14px}.wrap{padding:10px 10px 50px}.kpis{gap:8px}.kpi{padding:12px}.kpi .sub{font-size:.74rem;line-height:1.3}.glass{padding:12px}}
+
+.tw th:first-child,.tw td:first-child{position:static;background:none}
+.mbar{position:sticky;top:0;z-index:3;background:var(--bg);padding:8px 0;margin:0 0 6px;flex-wrap:nowrap;justify-content:space-between;border-bottom:1px solid var(--gb)}.mbar .btn{flex:1;white-space:nowrap}
+@media(max-width:640px){.tw{overflow:visible}.tw table,.tw tbody,.tw tr,.tw td{display:block}.tw tr{display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--gb)}.tw tr.th{display:none}.tw td{border:0;padding:2px 0;white-space:normal}.tw td:first-child{grid-column:1/-1;font-weight:700;font-size:1rem;margin-bottom:4px}.tw td[data-l]:before{content:attr(data-l);display:block;font-size:.72rem;color:var(--mu)}.pf{gap:0}.blk{padding:2px 10px 10px}}
+
+.mob{display:none}
+@media(max-width:640px){.tw{display:none}.mob{display:block}.b{height:10px}.cht{gap:9px}
+.mh,.mob summary{display:grid;grid-template-columns:84px 1fr 1fr 48px;gap:6px;align-items:center}
+.mh{font-size:.72rem;color:var(--mu);font-weight:600;padding:0 0 6px;border-bottom:1px solid var(--gb)}.mh i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--pc)}
+.mob details{border-bottom:1px solid var(--gb)}.mob summary{list-style:none;cursor:pointer;padding:11px 0;font-size:.9rem}.mob summary::-webkit-details-marker{display:none}
+.mob summary b{font-weight:700}.mob .ok{color:var(--ok);font-weight:700}
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;padding:2px 0 12px;font-size:.88rem}.dg .sub{font-size:.72rem;display:block}}
 </style></head><body>
 <div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="wrap">
@@ -101,7 +146,7 @@ const getV=async r=>rows(await sc('get_values',{range:r}));
 const putV=(r,v)=>sc('update_values',{range:r,values:v,valueInputOption:'USER_ENTERED'});
 const opts=(a,v)=>a.map((x,i)=>`<option value="${E(typeof x==='string'?x:i)}"${(typeof x==='string'?x:String(i))===String(v)?' selected':''}>${E(typeof x==='string'?x:x)}</option>`).join('');
 const mOpts=v=>BL.map((b,i)=>`<option value="${i}"${i==v?' selected':''}>${b}</option>`).join('');
-const fld=(id,l,v,t)=>`<label for="${id}">${l}</label>`+(t==='ta'?`<textarea id="${id}">${E(v)}</textarea>`:`<input id="${id}" ${t&&t!=='tx'?'type="'+t+'"':''} value="${E(v)}">`);
+const fld=(id,l,v,t)=>`<div><label for="${id}">${l}</label>`+(t==='ta'?`<textarea id="${id}">${E(v)}</textarea>`:`<input id="${id}" ${t&&t!=='tx'?'type="'+t+'"':''} value="${E(v)}">`)+'</div>';
 const refSel=id=>refs.length?`<label for="${id}">Ambil dari Referensi</label><select id="${id}" data-pick="${id}"><option value="">— pilih referensi —</option>${refs.map(r=>`<option value="${E(r.link)}">${E(r.judul)}</option>`).join('')}</select>`:'';
 function embed(u){try{const x=new URL(u),h=x.hostname.replace(/^www\.|^m\./,'');let m;
 if(h==='youtu.be'){m=x.pathname.match(/^\/([\w-]{6,})/);return m&&'https://www.youtube.com/embed/'+m[1]}
@@ -110,7 +155,7 @@ if(h==='tiktok.com'){m=x.pathname.match(/\/video\/(\d+)/);return m&&'https://www
 if(h==='instagram.com'){m=x.pathname.match(/\/(reels?|p)\/([\w-]+)/);return m&&'https://www.instagram.com/'+(m[1]==='p'?'p':'reel')+'/'+m[2]+'/embed'}}catch(e){}return null}
 const okUrl=u=>{try{return new URL(u).protocol==='https:'}catch(e){return false}};
 function sel(){return `<select id="mm" style="max-width:200px">${mOpts(S.m)}</select>`}
-function nav(){$('#nav').innerHTML=TABS.map(t=>`<button data-a="tab" data-t="${t[0]}" class="${S.tab===t[0]?'on':''}">${t[1]}</button>`).join('')}
+function nav(){const I={ref:'<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>',vid:'<rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4z"/>',trk:'<path d="M3 3v18h18"/><path d="m7 15 4-5 3 3 5-7"/>',dash:'<path d="m3 11 9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/>'};$('#nav').innerHTML=TABS.map(t=>`<button class="nv ${S.tab===t[0]?'on':''}" data-a="tab" data-t="${t[0]}" aria-label="${t[1]}"><svg viewBox="0 0 24 24" aria-hidden="true">${I[t[0]]}</svg><span>${t[1]}</span></button>`).join('')}
 function load(){$('#v').innerHTML='<div class="glass">Memuat…</div>'}
 function fail(e){$('#v').innerHTML=`<div class="glass err"><b>Tidak bisa memuat data.</b><br>${E(em(e))}<div class="row" style="margin-top:10px"><button class="btn s" data-a="reload">Coba lagi</button></div></div>`}
 async function go(){nav();try{await({ref:vRef,vid:vVid,trk:vTrk,dash:vDash})[S.tab]()}catch(e){fail(e)}}
@@ -127,42 +172,59 @@ $('#v').innerHTML=`<div class="glass"><h2>Tambah referensi</h2>
 async function vVid(){load();const m=S.m,n=dim(m);let r=await getV(`${q(BL[m])}!A2:P${n+1}`);C.vid=r.map(x=>pad(x,16));drawVid()}
 function drawVid(){const r=C.vid,f=r.filter(x=>x[7]).length,p=r.filter(x=>x[14]==='Done').length;
 $('#v').innerHTML=`<div class="glass"><div class="row" style="justify-content:space-between"><h2>Plan video TikTok &amp; Instagram</h2>${sel()}</div><div class="row"><span class="chip">Terisi: ${f}/${r.length}</span><span class="chip Done">Selesai: ${p}</span></div></div><div class="glass list">${r.map((x,i)=>{const d=new Date(Y,S.m,i+1);const st=x[14]||'Belum';return `<div class="item" data-a="editvid" data-i="${i}"><span class="d">${i+1} ${BL[S.m].slice(0,3)}</span><span class="sub">${HR[d.getDay()]}</span><span class="t">${E(x[7])||'<i class="sub">— kosong —</i>'}</span><span class="chip ${E(st)}">${E(st)}</span></div>`}).join('')}</div>`}
-function formVid(i){const x=C.vid[i];M={k:'vid',i};modal(`<h2>${i+1} ${BL[S.m]} ${Y}</h2><div class="g2">${fld('f_pilar','Pilar',x[5])}<div><label for="f_format">Format video</label><input id="f_format" list="fml" value="${E(x[6])}"><datalist id="fml">${FM.map(f=>`<option value="${f}">`).join('')}</datalist></div></div>${fld('f_judul','Judul',x[7])}${fld('f_hook','Hook 3 detik',x[8])}${fld('f_alur','Alur singkat',x[9],'ta')}<div class="g2">${fld('f_talent','Talent',x[10])}<div><label for="f_status">Status</label><select id="f_status">${opts(ST,x[14]||'Belum')}</select></div></div>${fld('f_caption','Caption',x[11],'ta')}${fld('f_hashtag','Hashtag',x[12])}${fld('f_cta','CTA',x[13])}${fld('f_link','Link referensi',x[15],'url')}${refSel('f_pick')}<div class="row" style="margin-top:12px"><button class="btn" data-a="savevid">Simpan ke Sheet</button><button class="btn s" data-a="close">Batal</button></div>`)}
+function formVid(i){const x=C.vid[i];M={k:'vid',i};modal(`<h2>${i+1} ${BL[S.m]} ${Y}</h2><div class="g2">${fld('f_pilar','Pilar',x[5])}<div><label for="f_format">Format video</label><input id="f_format" list="fml" value="${E(x[6])}"><datalist id="fml">${FM.map(f=>`<option value="${f}">`).join('')}</datalist></div></div>${fld('f_judul','Judul',x[7])}${fld('f_hook','Hook 3 detik',x[8])}${fld('f_alur','Alur singkat',x[9],'ta')}<div class="g2">${fld('f_talent','Talent',x[10])}<div><label for="f_status">Status</label><select id="f_status">${opts(ST,x[14]||'Belum')}</select></div></div>${fld('f_caption','Caption',x[11],'ta')}${fld('f_hashtag','Hashtag',x[12])}${fld('f_cta','CTA',x[13])}${fld('f_link','Link referensi',x[15],'url')}${refSel('f_pick')}<div class="row" style="margin-top:12px"><button class="btn" data-a="savevid">Simpan</button><button class="btn s" data-a="close">Batalkan</button></div>`)}
 async function saveVid(){const i=M.i,g=k=>$('#f_'+k).value.trim();const l=g('link');if(l&&!okUrl(l))return toast('Link referensi harus diawali https://',1);
 const v=['pilar','format','judul','hook','alur','talent','caption','hashtag','cta','status','link'].map(g);
 await putV(`${q(BL[S.m])}!F${i+2}:P${i+2}`,[v]);C.vid[i].splice(5,11,...v);toast('Tersimpan ke sheet ✓');close();drawVid()}
 /* Tracking */
-async function vTrk(){load();const m=S.m,n=dim(m);const r=await getV(`${q('Tracking '+BL[m])}!A2:Q${n+1}`);C.trk=r.map(x=>pad(x,17));drawTrk()}
-function drawTrk(){$('#v').innerHTML=`<div class="glass"><div class="row" style="justify-content:space-between"><h2>Tracking</h2>${sel()}</div><div class="tw"><table><tr><th>Tanggal</th><th>Judul</th><th>Views</th><th>ER %</th><th>Gain</th></tr>${C.trk.map((x,i)=>`<tr class="c" data-a="edittrk" data-i="${i}"><td>${i+1} ${BL[S.m].slice(0,3)}</td><td>${E(String(x[4]).slice(0,40))}</td><td>${x[6]!==''?fmt(num(x[6])):'–'}</td><td>${x[14]!==''?E(num(x[14]).toFixed(2)):'–'}</td><td>${x[13]!==''?fmt(num(x[13])):'–'}</td></tr>`).join('')}</table></div></div>`}
-function calc(){const g=k=>num($('#t_'+k).value),v=g('views'),gn=g('akhir')-g('awal'),er=v>0?(g('likes')+g('comments')+g('shares')+g('saves'))/v*100:0;return{gn,er:Math.round(er*100)/100}}
-function formTrk(i){const x=C.trk[i];M={k:'trk',i};const f=(k,l,j)=>fld('t_'+k,l,x[j],'number');
-modal(`<h2>${E(x[4])||'Konten'} · ${i+1} ${BL[S.m]}</h2><div class="g2">${f('views','Views',6)}${f('likes','Likes',7)}${f('comments','Comments',8)}${f('shares','Shares',9)}${f('saves','Saves',10)}${f('awal','Follower awal',11)}${f('akhir','Follower akhir',12)}</div><div class="note" style="margin-top:10px">Penambahan follower: <b id="pg">0</b> · Engagement rate: <b id="pe">0</b>%</div>${fld('t_cat','Catatan/Insight',x[15],'ta')}<label for="t_st">Status evaluasi</label><select id="t_st">${opts(['','Terbaik','Cukup','Perlu Improve'],x[16])}</select><div class="row" style="margin-top:12px"><button class="btn" data-a="savetrk">Simpan ke Sheet</button><button class="btn s" data-a="close">Batal</button></div>`);
-const up=()=>{const c=calc();$('#pg').textContent=fmt(c.gn);$('#pe').textContent=c.er.toFixed(2)};document.querySelectorAll('#mo input[type=number]').forEach(e=>e.oninput=up);up()}
-async function saveTrk(){const i=M.i,g=k=>$('#t_'+k).value.trim(),c=calc();
-const v=['views','likes','comments','shares','saves','awal','akhir'].map(k=>num(g(k)));
-const row=[...v,c.gn,c.er,g('cat'),g('st')],rw=i+2,tn=q('Tracking '+BL[S.m]);await putV(`${tn}!G${rw}:M${rw}`,[v]);await putV(`${tn}!P${rw}:Q${rw}`,[[g('cat'),g('st')]]);
-C.trk[i].splice(6,11,...row);toast('Tersimpan ke sheet ✓');close();drawTrk()}
+async function vTrk(){load();const m=S.m,n=dim(m);const r=await getV(`${q('Tracking '+BL[m])}!A2:AB${n+1}`);C.trk=r.map(x=>pad(x,28));drawTrk()}
+const kf=n=>n>=1e6?(n/1e6).toFixed(1).replace('.',',')+' jt':n>=1e3?(n/1e3).toFixed(1).replace('.',',')+' rb':String(Math.round(n));
+const lk=(u,n)=>u&&okUrl(u)?` <a href="${E(u)}" target="_blank" rel="noopener noreferrer" data-a="x" aria-label="Buka video ${n}" style="color:var(--ac);font-weight:700;text-decoration:none">↗</a>`:'';
+const st=(x,o,c,u,n)=>x[o]===''?`<span class="st ${c}">–${lk(u,n)}</span>`:`<span class="st ${c}"><b>${kf(num(x[o]))}</b> · ER ${x[o+8]!==''?num(x[o+8]).toFixed(1):'0'}%${lk(u,n)}</span>`;
+function drawTrk(){$('#v').innerHTML=`<div class="glass"><div class="row" style="justify-content:space-between"><h2>Tracking</h2>${sel()}</div><div class="leg"><span class="tt"><i></i>TikTok</span><span class="ig"><i></i>Instagram</span></div><div class="trk">${C.trk.map((x,i)=>`<div class="item" data-a="edittrk" data-i="${i}"><span class="d">${i+1} ${BL[S.m].slice(0,3)}</span><span class="t">${E(x[4])||'<i class="sub">— kosong —</i>'}</span><span class="sts">${st(x,6,'tt',x[26],'TikTok')}${st(x,15,'ig',x[27],'Instagram')}</span></div>`).join('')}</div></div>`}
+function calc(c){const g=k=>num($('#t_'+c+k).value),v=g('views');return{gn:g('akhir')-g('awal'),er:v>0?Math.round((g('likes')+g('comments')+g('shares')+g('saves'))/v*1e4)/100:0}}
+function formTrk(i){const x=C.trk[i];M={k:'trk',i};
+const blk=(c,nm,o,li)=>{const f=(k,l,j)=>fld('t_'+c+k,l,x[j],'number');return `<div class="blk ${c}"><h3>${nm}</h3>${fld('t_'+c+'link','Link video '+nm,x[li],'url')}<div class="g2" style="grid-template-columns:1fr 1fr">${f('views','Views',o)}${f('likes','Likes',o+1)}${f('comments','Comments',o+2)}${f('shares','Shares',o+3)}${f('saves','Saves',o+4)}${f('awal','Follower awal',o+5)}${f('akhir','Follower akhir',o+6)}</div><div class="note" style="margin:10px 0 0">Gain: <b id="pg_${c}">0</b> · ER: <b id="pe_${c}">0</b>%</div></div>`};
+modal(`<h2>${E(x[4])||'Konten'} · ${i+1} ${BL[S.m]}</h2><div class="pf">${blk('tt','TikTok',6,26)}${blk('ig','Instagram',15,27)}</div>${fld('t_cat','Catatan/Insight',x[24],'ta')}<label for="t_st">Status evaluasi</label><select id="t_st">${opts(['','Terbaik','Cukup','Perlu Improve'],x[25])}</select><div class="row" style="margin-top:12px"><button class="btn" data-a="savetrk">Simpan</button><button class="btn s" data-a="close">Batalkan</button></div>`);
+const up=()=>['tt','ig'].forEach(c=>{const z=calc(c);$('#pg_'+c).textContent=fmt(z.gn);$('#pe_'+c).textContent=z.er.toFixed(2)});document.querySelectorAll('#mo input[type=number]').forEach(e=>e.oninput=up);up()}
+async function saveTrk(){const i=M.i,rw=i+2,tn=q('Tracking '+BL[S.m]),g=k=>$('#t_'+k).value.trim();
+const val=c=>['views','likes','comments','shares','saves','awal','akhir'].map(k=>{const s=g(c+k);return s===''?'':num(s)});
+const tv=val('tt'),iv=val('ig'),lt=g('ttlink'),li=g('iglink');if((lt&&!okUrl(lt))||(li&&!okUrl(li)))return toast('Link video harus diawali https://',1);
+await putV(`${tn}!G${rw}:M${rw}`,[tv]);await putV(`${tn}!P${rw}:V${rw}`,[iv]);await putV(`${tn}!Y${rw}:AB${rw}`,[[g('cat'),g('st'),lt,li]]);
+const row=C.trk[i];row.splice(6,7,...tv);row.splice(15,7,...iv);
+[[6,tv],[15,iv]].forEach(([o,a])=>{const z=n=>a[n]===''?0:a[n];row[o+7]=a[5]===''||a[6]===''?'':a[6]-a[5];row[o+8]=!a[0]?'':Math.round((z(1)+z(2)+z(3)+z(4))/a[0]*1e4)/100});
+row[24]=g('cat');row[25]=g('st');row[26]=lt;row[27]=li;toast('Tersimpan ke sheet ✓');close();drawTrk()}
 /* Dashboard */
-async function vDash(){load();const res=await Promise.all(BL.map(async b=>{try{return{r:(await getV(`${q('Tracking '+b)}!A2:Q40`)).map(x=>pad(x,17))}}catch(e){return{e}}}));
+async function vDash(){load();const res=await Promise.all(BL.map(async b=>{try{return{r:(await getV(`${q('Tracking '+b)}!A2:Z40`)).map(x=>pad(x,26))}}catch(e){return{e}}}));
 const bad=res.filter(x=>x.e);if(bad.length===12)throw bad[0].e;
-const D=res.map(o=>{const r=(o.r||[]).filter(x=>num(x[6])>0);const vs=r.map(x=>num(x[6]));return{n:r.length,tv:vs.reduce((a,b)=>a+b,0),best:Math.max(0,...vs),gain:r.reduce((a,x)=>a+num(x[13]),0),er:r.map(x=>x[14]!==''?num(x[14]):(num(x[7])+num(x[8])+num(x[9])+num(x[10]))/num(x[6])*100),e:o.e}});
-const mil=D.filter(d=>d.best>=1e6).length,vid=D.reduce((a,d)=>a+d.n,0),gain=D.reduce((a,d)=>a+d.gain,0),tv=D.reduce((a,d)=>a+d.tv,0),all=D.flatMap(d=>d.er),er=all.length?all.reduce((a,b)=>a+b,0)/all.length:0;
-const k=(l,v,t,p)=>`<div class="glass kpi" style="margin:0"><div class="sub">${l}</div><div class="v">${v}</div><div class="sub">${t}</div><div class="bar"><i style="width:${Math.min(100,p)}%"></i></div></div>`;
-const mx=Math.max(1e6,...D.map(d=>d.tv)),W=720,H=220,bw=W/12;
-const svg=`<svg viewBox="0 0 ${W} ${H+30}" width="100%" role="img" aria-label="Views per bulan">${D.map((d,i)=>{const h=d.tv/mx*H;return `<rect x="${i*bw+8}" y="${H-h}" width="${bw-16}" height="${h}" rx="5" fill="var(--ac)" opacity=".85"/><text x="${i*bw+bw/2}" y="${H+16}" text-anchor="middle">${E(BL[i].slice(0,3))}</text>${d.tv?`<text x="${i*bw+bw/2}" y="${H-h-4}" text-anchor="middle">${E(d.tv>=1e6?(d.tv/1e6).toFixed(1)+'jt':d.tv>=1e3?Math.round(d.tv/1e3)+'rb':d.tv)}</text>`:''}`}).join('')}</svg>`;
-$('#v').innerHTML=`<div class="kpis" style="margin-bottom:14px">${k('Bulan ≥ 1 juta views',mil+' / 12','target 12 bulan',mil/12*100)}${k('Jumlah video',fmt(vid)+' / 365','target 365',vid/365*100)}${k('Follower gain',fmt(gain)+' / 12.000','target 12.000',gain/120)}${k('Total views',fmt(tv),'seluruh tahun',100)}${k('Rata-rata ER',er.toFixed(2)+'% / 8%','target 8%',er/8*100)}</div>${bad.length?`<div class="note err">${bad.length} sheet Tracking gagal dibaca: ${E(em(bad[0].e))}</div>`:''}<div class="glass"><h2>Views per bulan</h2>${svg}</div><div class="glass"><h2>Per bulan</h2><div class="tw"><table><tr><th>Bulan</th><th>Video</th><th>Total views</th><th>Views terbaik</th><th>Gain</th><th>ER %</th></tr>${D.map((d,i)=>`<tr><td>${BL[i]}</td><td>${d.n}</td><td>${fmt(d.tv)}</td><td>${fmt(d.best)} ${d.best>=1e6?'<b style="color:var(--ok)">✓</b>':''}</td><td>${fmt(d.gain)}</td><td>${d.er.length?(d.er.reduce((a,b)=>a+b,0)/d.er.length).toFixed(2):'–'}</td></tr>`).join('')}</table></div></div>`}
+const pl=(r,o)=>{const a=r.filter(x=>num(x[o])>0),vs=a.map(x=>num(x[o]));return{tv:vs.reduce((p,c)=>p+c,0),best:Math.max(0,...vs),gain:r.reduce((p,x)=>p+num(x[o+7]),0),er:a.map(x=>x[o+8]!==''?num(x[o+8]):(num(x[o+1])+num(x[o+2])+num(x[o+3])+num(x[o+4]))/num(x[o])*100)}};
+C.dash={bad,D:res.map(o=>{const r=o.r||[];return{n:r.filter(x=>num(x[6])>0||num(x[15])>0).length,tt:pl(r,6),ig:pl(r,15)}})};drawDash()}
+function drawDash(){const{bad,D}=C.dash,md=S.cmode||'best',T=1e6,sum=f=>D.reduce((a,d)=>a+f(d),0),avg=a=>a.length?a.reduce((p,c)=>p+c,0)/a.length:0;
+const mt=D.filter(d=>d.tt.best>=T).length,mi=D.filter(d=>d.ig.best>=T).length,vid=sum(d=>d.n),gt=sum(d=>d.tt.gain),gi=sum(d=>d.ig.gain),vt=sum(d=>d.tt.tv),vi=sum(d=>d.ig.tv),et=avg(D.flatMap(d=>d.tt.er)),ei=avg(D.flatMap(d=>d.ig.er)),bt=Math.max(...D.map(d=>d.tt.best)),bi=Math.max(...D.map(d=>d.ig.best));
+const k=(c,l,v,t,p)=>`<div class="glass kpi ${c}" style="margin:0"><div class="sub">${l}</div><div class="v">${v}</div><div class="sub">${t}</div><div class="bar"><i style="width:${Math.min(100,p)}%"></i></div></div>`;
+const vv=d=>md==='best'?[d.tt.best,d.ig.best]:[d.tt.tv,d.ig.tv],mx=Math.max(T,...D.flatMap(vv));
+const bar=(c,l,n,x)=>`<span class="b ${x||''}" style="--p:${(n/mx*100).toFixed(1)}%;--c:${c}" title="${l}: ${fmt(n)}"><em>${kf(n)}</em></span>`;
+const chart=`<div class="cht">${D.map((d,i)=>{const[a,b]=vv(d);return `<div class="cm"><div class="bars">${bar('#f4d90f','TikTok',a)}${bar('#5b83e6','Target',T,'tg')}${bar('#6cc0f7','Instagram',b)}</div><span class="ml">${BL[i].slice(0,3)}</span></div>`}).join('')}</div>`;
+const sg=(t,l)=>`<button class="btn ${md===t?'':'s'}" data-a="cmode" data-t="${t}">${l}</button>`;
+const ea=a=>a.length?avg(a).toFixed(2):'–';
+const cv=(n,b)=>kf(n)+(b>=T?' <span class="ok">✓</span>':''),dc=(l,v)=>`<div><span class="sub">${l}</span>${v}</div>`;
+const mob=`<div class="mob"><div class="mh"><span>Bulan</span><span class="tt"><i></i>TikTok</span><span class="ig"><i></i>Instagram</span><span>Video</span></div>${D.map((d,i)=>`<details><summary><b>${BL[i]}</b><span>${cv(d.tt.tv,d.tt.best)}</span><span>${cv(d.ig.tv,d.ig.best)}</span><span>${d.n}</span></summary><div class="dg">${dc('Terbaik TikTok',fmt(d.tt.best))}${dc('Terbaik Instagram',fmt(d.ig.best))}${dc('Gain follower',fmt(d.tt.gain+d.ig.gain))}${dc('ER TikTok / IG',ea(d.tt.er)+' / '+ea(d.ig.er))}</div></details>`).join('')}<p class="sub" style="margin:8px 0 0">Ketuk bulan untuk detail.</p></div>`;
+$('#v').innerHTML=`<div class="kpis" style="margin-bottom:14px">${k('tt','Views TikTok',fmt(vt),'Terbaik '+kf(bt)+' / 1 jt',bt/T*100)}${k('ig','Views Instagram',fmt(vi),'Terbaik '+kf(bi)+' / 1 jt',bi/T*100)}${k('tt','Bulan ≥ 1 jt TikTok',mt+' / 12','target 12 bulan',mt/12*100)}${k('ig','Bulan ≥ 1 jt Instagram',mi+' / 12','target 12 bulan',mi/12*100)}${k('','Jumlah video',fmt(vid)+' / 365','1 video ke 2 platform',vid/365*100)}${k('','Follower gain',fmt(gt+gi)+' / 12.000','TT '+fmt(gt)+' · IG '+fmt(gi),(gt+gi)/120)}${k('tt','ER TikTok',et.toFixed(2)+'% / 8%','target 8%',et/8*100)}${k('ig','ER Instagram',ei.toFixed(2)+'% / 8%','target 8%',ei/8*100)}</div>${bad.length?`<div class="note err">${bad.length} sheet Tracking gagal dibaca: ${E(em(bad[0].e))}</div>`:''}
+<div class="glass"><div class="row" style="justify-content:space-between"><h2>Views per bulan</h2><div class="seg">${sg('best','Video terbaik')}${sg('total','Total views')}</div></div><div class="leg"><span class="tt"><i></i>TikTok</span><span class="tg"><i></i>Target 1 jt</span><span class="ig"><i></i>Instagram</span></div>${chart}</div>
+<div class="glass"><h2>Per bulan</h2><div class="tw"><table><tr class="th"><th>Bulan</th><th>Video</th><th>Views TikTok</th><th>Terbaik TT</th><th>Views IG</th><th>Terbaik IG</th><th>Gain</th><th>ER TT</th><th>ER IG</th></tr>${D.map((d,i)=>`<tr><td>${BL[i]}</td><td data-l="Video">${d.n}</td><td data-l="Views TikTok">${fmt(d.tt.tv)}</td><td data-l="Terbaik TikTok">${fmt(d.tt.best)} ${d.tt.best>=T?'<b style="color:var(--ok)">✓</b>':''}</td><td data-l="Views IG">${fmt(d.ig.tv)}</td><td data-l="Terbaik IG">${fmt(d.ig.best)} ${d.ig.best>=T?'<b style="color:var(--ok)">✓</b>':''}</td><td data-l="Gain">${fmt(d.tt.gain+d.ig.gain)}</td><td data-l="ER TikTok">${ea(d.tt.er)}</td><td data-l="ER IG">${ea(d.ig.er)}</td></tr>`).join('')}</table></div>${mob}</div>`}
 /* Modal & events */
-function modal(h){$('#mo').innerHTML=`<div class="ov"><div class="glass md" role="dialog">${h}</div></div>`}
+function modal(h){$('#mo').innerHTML=`<div class="ov"><div class="glass md" role="dialog">${h}</div></div>`;const md=$('#mo .md'),bar=[...md.children].reverse().find(e=>e.classList.contains('row')&&e.querySelector('[data-a]'));if(bar&&md.querySelector('h2')){bar.className='row mbar';bar.removeAttribute('style');bar.append(...[...bar.children].reverse());md.insertBefore(bar,md.firstChild)}}
 function ask(t){return new Promise(r=>{modal(`<h2>${E(t)}</h2><div class="row" style="margin-top:12px"><button class="btn d" id="ky">Ya, hapus</button><button class="btn s" id="kn">Batal</button></div>`);$('#ky').onclick=()=>{close();r(true)};$('#kn').onclick=()=>{close();r(false)}})}
 function close(){$('#mo').innerHTML='';M=null}
-function useRef(id){const r=refs.find(x=>x.id===id);if(!r)return;M={k:'use',link:r.link};modal(`<h2>Pakai di plan video</h2><p class="sub">${E(r.judul)}</p><div class="g2"><div><label for="um">Bulan</label><select id="um">${mOpts(S.m)}</select></div><div><label for="ud">Tanggal</label><select id="ud"></select></div></div><div class="row" style="margin-top:12px"><button class="btn" data-a="saveuse">Tulis ke sheet</button><button class="btn s" data-a="close">Batal</button></div>`);const f=()=>{const n=dim(+$('#um').value);$('#ud').innerHTML=Array.from({length:n},(_,i)=>`<option>${i+1}</option>`).join('')};$('#um').onchange=f;f()}
+function useRef(id){const r=refs.find(x=>x.id===id);if(!r)return;M={k:'use',link:r.link};modal(`<h2>Pakai di plan video</h2><p class="sub">${E(r.judul)}</p><div class="g2"><div><label for="um">Bulan</label><select id="um">${mOpts(S.m)}</select></div><div><label for="ud">Tanggal</label><select id="ud"></select></div></div><div class="row" style="margin-top:12px"><button class="btn" data-a="saveuse">Tulis ke sheet</button><button class="btn s" data-a="close">Batalkan</button></div>`);const f=()=>{const n=dim(+$('#um').value);$('#ud').innerHTML=Array.from({length:n},(_,i)=>`<option>${i+1}</option>`).join('')};$('#um').onchange=f;f()}
 async function saveUse(){const m=+$('#um').value,d=+$('#ud').value;await putV(`${q(BL[m])}!P${d+1}`,[[M.link]]);toast(`Link ditulis ke ${d} ${BL[m]} ✓`);close()}
 async function addRef(){const l=$('#rl').value.trim(),j=$('#rj').value.trim();if(!okUrl(l))return toast('Link wajib diawali https://',1);if(!j)return toast('Judul wajib diisi',1);
 await sc('append_values',{range:"'Referensi'!A:E",values:[['r'+Date.now().toString(36),l,j,$('#rn').value.trim(),Date.now()]]});toast('Referensi disimpan ✓');vRef()}
 const A={tab:d=>{S.tab=d.t;go()},reload:()=>go(),close,addref:addRef,useref:d=>useRef(d.i),saveuse:saveUse,
 delref:async d=>{if(!await ask('Hapus referensi ini?'))return;const rr=refs.find(x=>x.id===d.i);if(!rr)return;await sc('batch_clear_values',{ranges:[`'Referensi'!A${rr.row}:E${rr.row}`]});toast('Referensi dihapus');vRef()},
-editvid:d=>formVid(+d.i),savevid:saveVid,edittrk:d=>formTrk(+d.i),savetrk:saveTrk};
+editvid:d=>formVid(+d.i),savevid:saveVid,edittrk:d=>formTrk(+d.i),savetrk:saveTrk,cmode:d=>{S.cmode=d.t;drawDash()}};
 document.addEventListener('click',async e=>{const t=e.target.closest('[data-a]');if(!t||!A[t.dataset.a])return;if(t.tagName==='BUTTON')t.disabled=true;try{await A[t.dataset.a](t.dataset)}catch(x){toast(em(x),1)}finally{if(t.isConnected)t.disabled=false}});
 document.addEventListener('change',e=>{const t=e.target;if(t.id==='mm'){S.m=+t.value;go()}else if(t.dataset.pick&&t.value){$('#'+t.dataset.pick.replace('_pick','_link')).value=t.value}});
+document.addEventListener('toggle',e=>{const d=e.target;if(d.matches&&d.matches('.mob details')&&d.open)document.querySelectorAll('.mob details[open]').forEach(x=>{if(x!==d)x.open=false})},true);
 nav();go();loadRefs().catch(()=>{});
 </script></body></html>
