@@ -220,7 +220,7 @@ function useRef(id){const r=refs.find(x=>x.id===id);if(!r)return;M={k:'use',link
 async function saveUse(){const m=+$('#um').value,d=+$('#ud').value;await putV(`${q(BL[m])}!P${d+1}`,[[M.link]]);toast(`Link ditulis ke ${d} ${BL[m]} ✓`);close()}
 async function addRef(){const l=$('#rl').value.trim(),j=$('#rj').value.trim();if(!okUrl(l))return toast('Link wajib diawali https://',1);if(!j)return toast('Judul wajib diisi',1);
 await sc('append_values',{range:"'Referensi'!A:E",values:[['r'+Date.now().toString(36),l,j,$('#rn').value.trim(),Date.now()]]});toast('Referensi disimpan ✓');vRef()}
-const A={tab:d=>{S.tab=d.t;go()},reload:()=>go(),close,addref:addRef,useref:d=>useRef(d.i),saveuse:saveUse,
+const A={tab:d=>{S.tab=d.t;if(d.t==='vid'||d.t==='trk')S.m=new Date().getMonth();go()},reload:()=>go(),close,addref:addRef,useref:d=>useRef(d.i),saveuse:saveUse,
 delref:async d=>{if(!await ask('Hapus referensi ini?'))return;const rr=refs.find(x=>x.id===d.i);if(!rr)return;await sc('batch_clear_values',{ranges:[`'Referensi'!A${rr.row}:E${rr.row}`]});toast('Referensi dihapus');vRef()},
 editvid:d=>formVid(+d.i),savevid:saveVid,edittrk:d=>formTrk(+d.i),savetrk:saveTrk,cmode:d=>{S.cmode=d.t;drawDash()}};
 document.addEventListener('click',async e=>{const t=e.target.closest('[data-a]');if(!t||!A[t.dataset.a])return;if(t.tagName==='BUTTON')t.disabled=true;try{await A[t.dataset.a](t.dataset)}catch(x){toast(em(x),1)}finally{if(t.isConnected)t.disabled=false}});
